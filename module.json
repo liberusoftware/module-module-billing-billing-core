@@ -3,7 +3,7 @@
   "name": "module-billing-billing-core",
   "display_name": "Billing Core",
   "description": "Billing accounts, contacts, currencies, tax profiles, sequences, terms, settings, and deterministic amount primitives.",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "category": "capability",
   "provider": "Liberu\\Billing\\Core\\BillingCoreServiceProvider",
   "requires": {
